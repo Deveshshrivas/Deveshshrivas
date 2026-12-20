@@ -72,30 +72,44 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <b>🕉️ Vishwageeta (Vishwa Geeta Pratishthanam)</b> · <a href="https://vishwageeta.org/">Live ↗</a> · <a href="https://github.com/Deveshshrivas/vishwageeta.org">GitHub (Private) ↗</a><br/>
+      <sub><i>Full-Stack Spiritual &amp; Exam Platform · Production</i></sub><br/><br/>
+      Production platform featuring online exam management with concurrency-safe roll numbers, membership &amp; donation flows, event registration, e-book flipbook reader, bilingual i18n (EN/HI), and RBAC admin dashboard.<br/><br/>
+      <code>React 18</code> · <code>Redux Toolkit</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>Sequelize</code> · <code>i18next</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Deveshshrivas/Mail-devesh"><b>📬 Destot Mail</b></a> · <a href="https://github.com/Deveshshrivas/Mail-devesh">GitHub ↗</a><br/>
       <sub><i>Business Email &amp; Developer API Platform · Infrastructure</i></sub><br/><br/>
       Multi-tenant email infrastructure featuring domain verification, scoped API keys, inbound/outbound processing, OTP, transactional and campaign workflows.<br/><br/>
       <code>Django REST</code> · <code>React/Vite</code> · <code>MongoDB</code> · <code>Celery</code> · <code>Redis</code> · <code>SMTP</code> · <code>Docker</code> · <code>Nginx</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Deveshshrivas/Salon-chatbot"><b>💬 Neko Salon AI Bot</b></a> · <a href="https://github.com/Deveshshrivas/Salon-chatbot">GitHub ↗</a><br/>
       <sub><i>AI Automation &amp; RAG Assistant · AI Automation</i></sub><br/><br/>
       End-to-end conversational assistant built on n8n workflows, webhooks, APIs, RAG retrieval, LLM orchestration, validation, retries, and fallback handling.<br/><br/>
       <code>n8n</code> · <code>RAG</code> · <code>LLMs</code> · <code>Webhooks</code> · <code>APIs</code> · <code>JavaScript</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Deveshshrivas/facerecognition"><b>👁️ Face Recognition Backend</b></a> · <a href="https://github.com/Deveshshrivas/facerecognition">GitHub ↗</a><br/>
       <sub><i>Embedding Search &amp; Matching API · ML / CV</i></sub><br/><br/>
       Django REST pipeline for image processing, InsightFace embedding extraction, FAISS vector similarity search, and high-speed face matching endpoints.<br/><br/>
       <code>Python</code> · <code>Django</code> · <code>DRF</code> · <code>InsightFace</code> · <code>FAISS</code> · <code>Computer Vision</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Deveshshrivas/chat"><b>🎥 Video Conference</b></a> · <a href="https://github.com/Deveshshrivas/chat">GitHub ↗</a><br/>
       <sub><i>Realtime Group Collaboration · Realtime</i></sub><br/><br/>
       Group video conferencing platform with dynamic rooms, persistent chat, and low-latency synchronized updates supporting 10–15 concurrent users per room.<br/><br/>
       <code>Agora Web SDK</code> · <code>Django</code> · <code>WebSockets</code> · <code>JavaScript</code> · <code>Realtime</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deveshshrivas/ai-attendance-system"><b>🧠 AI Attendance System</b></a> · <a href="https://github.com/Deveshshrivas/ai-attendance-system">GitHub ↗</a><br/>
+      <sub><i>Automated Vision Attendance · Computer Vision</i></sub><br/><br/>
+      Automated attendance capture and identity verification pipeline powered by face recognition models and structured backend APIs.<br/><br/>
+      <code>Python</code> · <code>Computer Vision</code> · <code>Face Recognition</code> · <code>REST APIs</code>
     </td>
   </tr>
 </table>
@@ -139,6 +153,7 @@
 <p align="left">
   <b>Data &amp; Infrastructure</b><br/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
