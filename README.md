@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-marquee.svg" alt="Python, Django, FastAPI, React, Next.js, RAG, n8n, InsightFace, FAISS, Docker, AWS" width="100%" />
+  <img src="./assets/tech-marquee.svg" alt="Python, LangChain, LangGraph, RAG, n8n, Django, FastAPI, React, Next.js, InsightFace, FAISS, Docker, AWS" width="100%" />
 </p>
 
 ---
@@ -120,6 +120,8 @@
 
 <p align="left">
   <b>AI &amp; Automation</b><br/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-4F46E5?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/RAG_Pipelines-7C3AED?style=flat-square&logo=googlegemini&logoColor=white" alt="RAG"/>
   <img src="https://img.shields.io/badge/LLM_Workflows-6366F1?style=flat-square&logo=anthropic&logoColor=white" alt="LLM Workflows"/>

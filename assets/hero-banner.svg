@@ -142,7 +142,7 @@
     <text x="72" y="219" class="mono" font-size="12" fill="#64748b">focus:</text>
 
     <g class="mono" font-size="12.5" font-weight="500" fill="#e2e8f0">
-      <text x="122" y="219" class="line-1">AI Automation · n8n · LLM Agents · Webhooks</text>
+      <text x="122" y="219" class="line-1">AI Agents · LangChain · LangGraph · n8n</text>
       <text x="122" y="219" class="line-2">RAG Systems · FAISS Search · InsightFace CV</text>
       <text x="122" y="219" class="line-3">Backend APIs · Django REST · FastAPI · WS</text>
       <text x="122" y="219" class="line-4">Production Infra · Docker · Redis · Celery · AWS</text>
