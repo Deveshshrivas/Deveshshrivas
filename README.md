@@ -41,18 +41,6 @@
 
 ---
 
-### 🧭 Experience
-
-| Role | Organization | Timeline | Focus & Impact |
-| :--- | :--- | :--- | :--- |
-| **AI Engineer** | **Nexora India** | `Present` · *Production* | Architecting and shipping full-stack AI systems, **LangChain / LangGraph** agent workflows, RAG pipelines, and production web applications. |
-| **AI Engineer** | **Codesstellar Private Limited** | `May 2026 — Aug 2026` · *Remote* | Built **n8n AI automation workflows** integrating webhooks, APIs, LLMs, RAG components, databases, and backend services; built scraper normalization pipelines and validation/routing flows. |
-| **AI Intern** | **Eoxs** | `Apr 2026 — May 2026` · *Remote* | Built AI-driven workflow automation using **n8n**, API integrations, triggers, conditional routing, and custom JavaScript to reduce repeated manual operations. |
-| **Full-Stack Software Engineer** | **Teknobit** | `Jan 2025 — March 2025` · *Gwalior, MP* | Built full-stack applications and a **Django face-recognition backend** powered by **InsightFace** embeddings and **FAISS** similarity search with REST APIs for upload, processing, and identity matching. |
-| **Machine Learning Intern** | **Fox Trading Solution** | `Oct 2023 — Nov 2023` · *Remote* | Modeled bike-sharing demand trends using **Python, Pandas, NumPy, Statsmodels, and Scikit-learn** for predictive operational insights. |
-
----
-
 ### 🚀 Featured Engineering Projects
 
 <table>
@@ -113,6 +101,18 @@
     </td>
   </tr>
 </table>
+
+---
+
+### 🧭 Experience
+
+| Role | Organization | Timeline | Focus & Impact |
+| :--- | :--- | :--- | :--- |
+| **AI Engineer** | **Nexora India** | `Present` · *Production* | Architecting and shipping full-stack AI systems, **LangChain / LangGraph** agent workflows, RAG pipelines, and production web applications. |
+| **AI Engineer** | **Codesstellar Private Limited** | `May 2026 — Aug 2026` · *Remote* | Built **n8n AI automation workflows** integrating webhooks, APIs, LLMs, RAG components, databases, and backend services; built scraper normalization pipelines and validation/routing flows. |
+| **AI Intern** | **Eoxs** | `Apr 2026 — May 2026` · *Remote* | Built AI-driven workflow automation using **n8n**, API integrations, triggers, conditional routing, and custom JavaScript to reduce repeated manual operations. |
+| **Full-Stack Software Engineer** | **Teknobit** | `Jan 2025 — March 2025` · *Gwalior, MP* | Built full-stack applications and a **Django face-recognition backend** powered by **InsightFace** embeddings and **FAISS** similarity search with REST APIs for upload, processing, and identity matching. |
+| **Machine Learning Intern** | **Fox Trading Solution** | `Oct 2023 — Nov 2023` · *Remote* | Modeled bike-sharing demand trends using **Python, Pandas, NumPy, Statsmodels, and Scikit-learn** for predictive operational insights. |
 
 ---
 
