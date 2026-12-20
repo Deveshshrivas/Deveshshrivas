@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="100%" role="img" aria-label="Devesh Shrivas GitHub Engineering Telemetry">
+  <defs>
+    <linearGradient id="statsBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <clipPath id="statsClip">
+      <rect x="2" y="2" width="896" height="221" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#statsClip)">
+    <rect x="2" y="2" width="896" height="221" rx="20" fill="#070b14"/>
+  </g>
+  <rect x="2" y="2" width="896" height="221" rx="20" fill="none" stroke="url(#statsBorder)" stroke-width="1.4"/>
+
+  <!-- Left Card: GitHub Telemetry -->
+  <rect x="22" y="18" width="430" height="189" rx="16" fill="#0b111d" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="40" y="42" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#a78bfa">GITHUB TELEMETRY</text>
+  <text x="434" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">SYNCED 2026-12-20</text>
+
+  <!-- Animated Contribution Ring -->
+  <g transform="translate(102, 124)">
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#1e293b" stroke-width="9"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="60.9" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="314.16" to="60.9" dur="1.2s" fill="freeze"/>
+    </circle>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#f8fafc">524</text>
+    <text x="0" y="15" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" letter-spacing="0.8" fill="#94a3b8">1Y CONTRIBS</text>
+  </g>
+
+  <!-- 2x2 Stat Pills -->
+  <g>
+    <rect x="176" y="64" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
+    <text x="190" y="84" class="mono" font-size="9.5" fill="#64748b">COMMITS (1Y)</text>
+    <text x="190" y="109" class="sans" font-size="20" font-weight="700" fill="#22d3ee">489</text>
+
+    <rect x="310" y="64" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
+    <text x="324" y="84" class="mono" font-size="9.5" fill="#64748b">OWNED REPOS</text>
+    <text x="324" y="109" class="sans" font-size="20" font-weight="700" fill="#a78bfa">111</text>
+
+    <rect x="176" y="132" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
+    <text x="190" y="152" class="mono" font-size="9.5" fill="#64748b">TOTAL STARS</text>
+    <text x="190" y="177" class="sans" font-size="20" font-weight="700" fill="#f472b6">134</text>
+
+    <rect x="310" y="132" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
+    <text x="324" y="152" class="mono" font-size="9.5" fill="#64748b">ACTIVE / STREAK</text>
+    <text x="324" y="177" class="sans" font-size="18" font-weight="700" fill="#34d399">71d · 8d</text>
+  </g>
+
+  <!-- Right Card: Primary Stack Distribution -->
+  <rect x="468" y="18" width="410" height="189" rx="16" fill="#0b111d" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="490" y="42" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#22d3ee">PRIMARY STACK BY REPO</text>
+  <text x="858" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">NON-FORK</text>
+
+    <g>
+      <circle cx="494" cy="70" r="4" fill="#a78bfa"/>
+      <text x="506" y="74" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
+      <text x="858" y="74" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">40 repos · 50.0%</text>
+      <rect x="490" y="80" width="368" height="6" rx="3" fill="#0f172a"/>
+      <rect x="490" y="80" width="184.0" height="6" rx="3" fill="#a78bfa" fill-opacity="0.9">
+        <animate attributeName="width" from="0" to="184.0" dur="0.9s" begin="0.00s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <circle cx="494" cy="97" r="4" fill="#818cf8"/>
+      <text x="506" y="101" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">Web UI (HTML/CSS)</text>
+      <text x="858" y="101" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">15 repos · 18.8%</text>
+      <rect x="490" y="107" width="368" height="6" rx="3" fill="#0f172a"/>
+      <rect x="490" y="107" width="69.2" height="6" rx="3" fill="#818cf8" fill-opacity="0.9">
+        <animate attributeName="width" from="0" to="69.2" dur="0.9s" begin="0.12s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <circle cx="494" cy="124" r="4" fill="#22d3ee"/>
+      <text x="506" y="128" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">Python</text>
+      <text x="858" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">12 repos · 15.0%</text>
+      <rect x="490" y="134" width="368" height="6" rx="3" fill="#0f172a"/>
+      <rect x="490" y="134" width="55.2" height="6" rx="3" fill="#22d3ee" fill-opacity="0.9">
+        <animate attributeName="width" from="0" to="55.2" dur="0.9s" begin="0.24s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <circle cx="494" cy="151" r="4" fill="#38bdf8"/>
+      <text x="506" y="155" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
+      <text x="858" y="155" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">6 repos · 7.5%</text>
+      <rect x="490" y="161" width="368" height="6" rx="3" fill="#0f172a"/>
+      <rect x="490" y="161" width="27.6" height="6" rx="3" fill="#38bdf8" fill-opacity="0.9">
+        <animate attributeName="width" from="0" to="27.6" dur="0.9s" begin="0.36s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <circle cx="494" cy="178" r="4" fill="#f472b6"/>
+      <text x="506" y="182" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">Jupyter Notebook</text>
+      <text x="858" y="182" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">5 repos · 6.2%</text>
+      <rect x="490" y="188" width="368" height="6" rx="3" fill="#0f172a"/>
+      <rect x="490" y="188" width="22.8" height="6" rx="3" fill="#f472b6" fill-opacity="0.9">
+        <animate attributeName="width" from="0" to="22.8" dur="0.9s" begin="0.48s" fill="freeze"/>
+      </rect>
+    </g>
+</svg>

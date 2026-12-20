@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" role="img" aria-label="Profile Terminal Status and Current Engineering Focus">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="896" height="232" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes fadeRow {
+      0%, 10% { opacity: 0.45; }
+      35%, 65% { opacity: 1; }
+      90%, 100% { opacity: 0.45; }
+    }
+    .cursor { animation: blink 1s step-end infinite; }
+    .r1 { animation: fadeRow 6s ease-in-out 0s infinite; }
+    .r2 { animation: fadeRow 6s ease-in-out 1s infinite; }
+    .r3 { animation: fadeRow 6s ease-in-out 2s infinite; }
+    .r4 { animation: fadeRow 6s ease-in-out 3s infinite; }
+    .r5 { animation: fadeRow 6s ease-in-out 4s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .r1, .r2, .r3, .r4, .r5 { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <rect x="2" y="2" width="896" height="232" rx="20" fill="#070b14"/>
+  </g>
+  <rect x="2" y="2" width="896" height="232" rx="20" fill="none" stroke="url(#termBorder)" stroke-width="1.4"/>
+
+  <!-- Left Panel: Terminal -->
+  <rect x="22" y="20" width="444" height="196" rx="14" fill="#0b111d" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="22" y="20" width="444" height="32" rx="14" fill="#0f172a"/>
+  <rect x="22" y="40" width="444" height="12" fill="#0f172a"/>
+  <circle cx="40" cy="36" r="4.5" fill="#ef4444" fill-opacity="0.85"/>
+  <circle cx="55" cy="36" r="4.5" fill="#f59e0b" fill-opacity="0.85"/>
+  <circle cx="70" cy="36" r="4.5" fill="#10b981" fill-opacity="0.85"/>
+  <text x="244" y="40" text-anchor="middle" class="mono" font-size="10.5" fill="#64748b">devesh@ai-eng: ~/profile</text>
+
+  <text x="38" y="74" class="mono" font-size="12" font-weight="700" fill="#22d3ee">$ profile --status</text>
+
+  <g class="mono" font-size="11.5">
+    <text x="38" y="98" class="r1"><tspan fill="#a78bfa">role     :</tspan> <tspan fill="#e2e8f0">AI Engineer @ Codesstellar</tspan></text>
+    <text x="38" y="120" class="r2"><tspan fill="#a78bfa">focus    :</tspan> <tspan fill="#e2e8f0">n8n · RAG · LLM Workflows · APIs</tspan></text>
+    <text x="38" y="142" class="r3"><tspan fill="#a78bfa">backend  :</tspan> <tspan fill="#e2e8f0">Django REST · FastAPI · WebSockets</tspan></text>
+    <text x="38" y="164" class="r4"><tspan fill="#a78bfa">infra    :</tspan> <tspan fill="#e2e8f0">Docker · Redis · Celery · AWS</tspan></text>
+    <text x="38" y="186" class="r5"><tspan fill="#10b981">motto    :</tspan> <tspan fill="#cbd5e1">"Always learning, always curious."</tspan></text>
+  </g>
+  <text x="38" y="205" class="mono" font-size="11.5" fill="#64748b">$</text>
+  <rect x="52" y="194" width="7" height="14" rx="1.5" fill="#a78bfa" class="cursor"/>
+
+  <!-- Right Panel: Current Focus 2x2 Grid -->
+  <text x="488" y="34" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#94a3b8">CURRENT FOCUS</text>
+  <text x="876" y="34" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#e2e8f0">AI + Automation + Backend</text>
+
+  <!-- 2x2 Cards: each w=188, h=80 -->
+  <g>
+    <!-- Card 1 -->
+    <rect x="488" y="50" width="188" height="78" rx="14" fill="#0b111d" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="504" cy="68" r="3.5" fill="#8b5cf6"/>
+    <text x="514" y="72" class="sans" font-size="13" font-weight="700" fill="#f8fafc">RAG Systems</text>
+    <text x="502" y="95" class="sans" font-size="11.5" fill="#94a3b8">Retrieval + LLM workflows</text>
+    <text x="502" y="113" class="mono" font-size="9.5" fill="#a78bfa">FAISS · Embeddings</text>
+
+    <!-- Card 2 -->
+    <rect x="690" y="50" width="188" height="78" rx="14" fill="#0b111d" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="706" cy="68" r="3.5" fill="#06b6d4"/>
+    <text x="716" y="72" class="sans" font-size="13" font-weight="700" fill="#f8fafc">Automation</text>
+    <text x="704" y="95" class="sans" font-size="11.5" fill="#94a3b8">n8n, webhooks, APIs</text>
+    <text x="704" y="113" class="mono" font-size="9.5" fill="#67e8f9">Scrapers · Routing</text>
+
+    <!-- Card 3 -->
+    <rect x="488" y="138" width="188" height="78" rx="14" fill="#0b111d" stroke="#e879f9" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="504" cy="156" r="3.5" fill="#e879f9"/>
+    <text x="514" y="160" class="sans" font-size="13" font-weight="700" fill="#f8fafc">Backend</text>
+    <text x="502" y="183" class="sans" font-size="11.5" fill="#94a3b8">Django, FastAPI, REST</text>
+    <text x="502" y="201" class="mono" font-size="9.5" fill="#f0abfc">DRF · WebSockets · SMTP</text>
+
+    <!-- Card 4 -->
+    <rect x="690" y="138" width="188" height="78" rx="14" fill="#0b111d" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="706" cy="156" r="3.5" fill="#10b981"/>
+    <text x="716" y="160" class="sans" font-size="13" font-weight="700" fill="#f8fafc">Infrastructure</text>
+    <text x="704" y="183" class="sans" font-size="11.5" fill="#94a3b8">Docker, Redis, AWS</text>
+    <text x="704" y="201" class="mono" font-size="9.5" fill="#6ee7b7">Celery · Nginx · Azure</text>
+  </g>
+</svg>

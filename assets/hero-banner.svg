@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" role="img" aria-label="Devesh Shrivas - AI Engineer Hero Banner">
+  <defs>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#e879f9;#22d3ee;#a78bfa" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#e879f9">
+        <animate attributeName="stop-color" values="#e879f9;#22d3ee;#a78bfa;#e879f9" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#a78bfa;#e879f9;#22d3ee" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="hubFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="316" rx="22"/>
+    </clipPath>
+
+    <!-- Neural pathway definitions for animateMotion -->
+    <path id="pHubLLM" d="M 705,158 L 705,62"/>
+    <path id="pHubN8n" d="M 705,158 L 788,110"/>
+    <path id="pHubFaiss" d="M 705,158 L 788,206"/>
+    <path id="pHubDocker" d="M 705,158 L 705,254"/>
+    <path id="pHubDjango" d="M 705,158 L 622,206"/>
+    <path id="pHubFastAPI" d="M 705,158 L 622,110"/>
+    <path id="pRingLoop" d="M 705,62 Q 758,72 788,110 Q 804,158 788,206 Q 758,244 705,254 Q 652,244 622,206 Q 606,158 622,110 Q 652,72 705,62 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.75; }
+      75%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes cycle1 {
+      0%, 21% { opacity: 1; transform: translateY(0); }
+      25%, 96% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cycle2 {
+      0%, 23% { opacity: 0; transform: translateY(6px); }
+      27%, 46% { opacity: 1; transform: translateY(0); }
+      50%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle3 {
+      0%, 48% { opacity: 0; transform: translateY(6px); }
+      52%, 71% { opacity: 1; transform: translateY(0); }
+      75%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle4 {
+      0%, 73% { opacity: 0; transform: translateY(6px); }
+      77%, 96% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    .ping-ring { transform-origin: 58px 46px; animation: ping 2.2s cubic-bezier(0,0,0.2,1) infinite; }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .line-1 { animation: cycle1 14s ease-in-out infinite; }
+    .line-2 { animation: cycle2 14s ease-in-out infinite; }
+    .line-3 { animation: cycle3 14s ease-in-out infinite; }
+    .line-4 { animation: cycle4 14s ease-in-out infinite; }
+    .eq1 { transform-origin: 830px 49px; animation: eqBar 1.1s ease-in-out infinite; }
+    .eq2 { transform-origin: 836px 49px; animation: eqBar 0.85s ease-in-out 0.2s infinite; }
+    .eq3 { transform-origin: 842px 49px; animation: eqBar 1.25s ease-in-out 0.4s infinite; }
+    .eq4 { transform-origin: 848px 49px; animation: eqBar 0.95s ease-in-out 0.1s infinite; }
+    .hub-pulse { animation: breathe 3.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ping-ring, .cursor, .line-1, .line-2, .line-3, .line-4, .eq1, .eq2, .eq3, .eq4, .hub-pulse {
+        animation: none;
+      }
+      .line-2, .line-3, .line-4 { opacity: 0; }
+      .line-1 { opacity: 1; }
+    }
+  </style>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="896" height="316" rx="22" fill="#070b14"/>
+    <rect x="2" y="2" width="896" height="316" fill="url(#dotGrid)"/>
+    <circle cx="150" cy="70" r="220" fill="url(#glowViolet)"/>
+    <circle cx="760" cy="250" r="210" fill="url(#glowCyan)"/>
+  </g>
+  <rect x="2" y="2" width="896" height="316" rx="22" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
+
+  <!-- Left Column: Status, Identity, Headline, Animated Terminal Bar -->
+  <g>
+    <!-- Live Status Pill -->
+    <rect x="42" y="32" width="246" height="28" rx="14" fill="#10b981" fill-opacity="0.10" stroke="#10b981" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="58" cy="46" r="4" fill="#10b981" class="ping-ring"/>
+    <circle cx="58" cy="46" r="4" fill="#10b981"/>
+    <text x="72" y="50" class="sans" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#6ee7b7">AI ENGINEER · BENGALURU, IN</text>
+
+    <!-- Main Name & Headline -->
+    <text x="42" y="102" class="sans" font-size="37" font-weight="800" letter-spacing="-1.2" fill="#f8fafc">Devesh Shrivas</text>
+
+    <text x="42" y="138" class="sans" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#cbd5e1">
+      I build <tspan fill="url(#accentText)" font-weight="700">AI systems</tspan> and
+    </text>
+    <text x="42" y="168" class="sans" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#cbd5e1">
+      <tspan fill="url(#accentText)" font-weight="700">full-stack products</tspan> that ship.
+    </text>
+
+    <!-- Animated Command Bar -->
+    <rect x="42" y="192" width="484" height="44" rx="12" fill="#0b111d" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="58" y="219" class="mono" font-size="12.5" font-weight="700" fill="#a78bfa">$</text>
+    <text x="72" y="219" class="mono" font-size="12" fill="#64748b">focus:</text>
+
+    <g class="mono" font-size="12.5" font-weight="500" fill="#e2e8f0">
+      <text x="122" y="219" class="line-1">AI Automation · n8n · LLM Agents · Webhooks</text>
+      <text x="122" y="219" class="line-2">RAG Systems · FAISS Search · InsightFace CV</text>
+      <text x="122" y="219" class="line-3">Backend APIs · Django REST · FastAPI · WS</text>
+      <text x="122" y="219" class="line-4">Production Infra · Docker · Redis · Celery · AWS</text>
+    </g>
+    <rect x="503" y="206" width="7" height="17" rx="1.5" fill="#22d3ee" class="cursor"/>
+
+    <!-- Bottom Metadata Pills -->
+    <g class="mono" font-size="10.5" fill="#94a3b8" text-anchor="middle">
+      <rect x="42" y="254" width="194" height="28" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="139" y="272">AI Engineer @ Codesstellar</text>
+
+      <rect x="246" y="254" width="136" height="28" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="314" y="272">B.Tech CSE · 2025</text>
+
+      <rect x="392" y="254" width="174" height="28" rx="8" fill="#7c3aed" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.32"/>
+      <text x="479" y="272" fill="#ddd6fe">deveshshrivas.github.io</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Animated Neural / Agentic Architecture Mesh -->
+  <g>
+    <!-- Top Right Telemetry Tag -->
+    <rect x="752" y="32" width="108" height="28" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+    <text x="765" y="50" class="mono" font-size="10.5" font-weight="600" fill="#c4b5fd">LIVE · 2026</text>
+    <rect x="829" y="39" width="3" height="12" rx="1" fill="#22d3ee" class="eq1"/>
+    <rect x="835" y="39" width="3" height="12" rx="1" fill="#a78bfa" class="eq2"/>
+    <rect x="841" y="39" width="3" height="12" rx="1" fill="#e879f9" class="eq3"/>
+    <rect x="847" y="39" width="3" height="12" rx="1" fill="#10b981" class="eq4"/>
+
+    <!-- Rotating Orbital Rings -->
+    <circle cx="705" cy="170" r="108" fill="none" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 705 170" to="360 705 170" dur="40s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="705" cy="170" r="70" fill="none" stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 705 170" to="0 705 170" dur="26s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Static Neural Edges (shifted y+12 to center at 705,170) -->
+    <g transform="translate(0, 12)">
+      <use href="#pRingLoop" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.2"/>
+      <use href="#pHubLLM" fill="none" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.3"/>
+      <use href="#pHubN8n" fill="none" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.3"/>
+      <use href="#pHubFaiss" fill="none" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.3"/>
+      <use href="#pHubDocker" fill="none" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.3"/>
+      <use href="#pHubDjango" fill="none" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.3"/>
+      <use href="#pHubFastAPI" fill="none" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.3"/>
+
+      <!-- Animated Signal Pulses -->
+      <circle r="3" fill="#22d3ee">
+        <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#pHubLLM"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#a78bfa">
+        <animateMotion dur="3.0s" begin="0.4s" repeatCount="indefinite"><mpath href="#pHubN8n"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#e879f9">
+        <animateMotion dur="2.8s" begin="0.9s" repeatCount="indefinite"><mpath href="#pHubFaiss"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#22d3ee">
+        <animateMotion dur="3.2s" begin="1.3s" repeatCount="indefinite"><mpath href="#pHubDocker"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#34d399">
+        <animateMotion dur="2.7s" begin="0.6s" repeatCount="indefinite"><mpath href="#pHubDjango"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#a78bfa">
+        <animateMotion dur="2.9s" begin="1.6s" repeatCount="indefinite"><mpath href="#pHubFastAPI"/></animateMotion>
+      </circle>
+      <circle r="2.8" fill="#f8fafc">
+        <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#pRingLoop"/></animateMotion>
+      </circle>
+
+      <!-- Satellite Nodes -->
+      <g class="mono" font-size="9.5" font-weight="600" text-anchor="middle">
+        <!-- LLM/RAG -->
+        <rect x="668" y="47" width="74" height="24" rx="8" fill="#0b111d" stroke="#8b5cf6" stroke-opacity="0.7"/>
+        <text x="705" y="62.5" fill="#ddd6fe">LLM · RAG</text>
+
+        <!-- n8n -->
+        <rect x="758" y="98" width="60" height="24" rx="8" fill="#0b111d" stroke="#06b6d4" stroke-opacity="0.7"/>
+        <text x="788" y="113.5" fill="#a5f3fc">n8n</text>
+
+        <!-- FAISS -->
+        <rect x="756" y="194" width="64" height="24" rx="8" fill="#0b111d" stroke="#e879f9" stroke-opacity="0.7"/>
+        <text x="788" y="209.5" fill="#f5d0fe">FAISS</text>
+
+        <!-- Docker -->
+        <rect x="671" y="242" width="68" height="24" rx="8" fill="#0b111d" stroke="#06b6d4" stroke-opacity="0.7"/>
+        <text x="705" y="257.5" fill="#a5f3fc">Docker</text>
+
+        <!-- Django -->
+        <rect x="588" y="194" width="68" height="24" rx="8" fill="#0b111d" stroke="#10b981" stroke-opacity="0.7"/>
+        <text x="622" y="209.5" fill="#a7f3d0">Django</text>
+
+        <!-- FastAPI -->
+        <rect x="586" y="98" width="72" height="24" rx="8" fill="#0b111d" stroke="#8b5cf6" stroke-opacity="0.7"/>
+        <text x="622" y="113.5" fill="#ddd6fe">FastAPI</text>
+      </g>
+
+      <!-- Central Hub -->
+      <circle cx="705" cy="158" r="39" fill="#070b14" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.5"/>
+      <circle cx="705" cy="158" r="34" fill="url(#hubFill)" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1" class="hub-pulse"/>
+      <text x="705" y="155" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#ffffff">AI</text>
+      <text x="705" y="169" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#a5f3fc">SYSTEMS</text>
+    </g>
+  </g>
+</svg>

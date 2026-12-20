@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="100%" role="img" aria-label="Closing Banner - Let's build something useful">
+  <defs>
+    <linearGradient id="ctaBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.24"/>
+    </linearGradient>
+    <clipPath id="ctaClip">
+      <rect x="2" y="2" width="896" height="126" rx="20"/>
+    </clipPath>
+    <path id="sineWave1" d="M 0,104 C 150,78 300,124 450,98 C 600,72 750,120 900,96 L 900,130 L 0,130 Z"/>
+    <path id="sineWave2" d="M 0,98 C 150,122 300,76 450,102 C 600,126 750,78 900,104 L 900,130 L 0,130 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes waveShift {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-450px); }
+    }
+    .w-anim { animation: waveShift 10s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .w-anim { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#ctaClip)">
+    <rect x="2" y="2" width="896" height="126" rx="20" fill="#070b14"/>
+    <g class="w-anim" opacity="0.65">
+      <path d="M 0,104 Q 112.5,82 225,104 T 450,104 T 675,104 T 900,104 T 1125,104 T 1350,104 L 1350,132 L 0,132 Z" fill="url(#waveA)"/>
+    </g>
+    <path d="M 0,110 Q 150,90 300,110 T 600,110 T 900,110 L 900,132 L 0,132 Z" fill="#06b6d4" fill-opacity="0.10"/>
+  </g>
+  <rect x="2" y="2" width="896" height="126" rx="20" fill="none" stroke="url(#ctaBorder)" stroke-width="1.4"/>
+
+  <text x="450" y="34" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#a78bfa">LET'S BUILD SOMETHING USEFUL</text>
+  <text x="450" y="64" text-anchor="middle" class="sans" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">Have an AI, automation or software problem to solve?</text>
+  <text x="450" y="90" text-anchor="middle" class="sans" font-size="12.5" fill="#94a3b8">“Take yourself like a student — always learning, always curious.”</text>
+</svg>

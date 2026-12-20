@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="100%" role="img" aria-label="Technical Stack Marquee">
+  <defs>
+    <linearGradient id="stripBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090e18" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#090e18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090e18" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090e18" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="marqueeClip">
+      <rect x="2" y="2" width="896" height="50" rx="14"/>
+    </clipPath>
+
+    <!-- Single seamless sequence of width 1760 -->
+    <g id="marqueeSequence">
+      <text x="20" y="31" class="mtxt">PYTHON</text><circle cx="105" cy="27" r="2.5" fill="#8b5cf6"/>
+      <text x="128" y="31" class="mtxt">DJANGO</text><circle cx="212" cy="27" r="2.5" fill="#06b6d4"/>
+      <text x="235" y="31" class="mtxt">FASTAPI</text><circle cx="322" cy="27" r="2.5" fill="#e879f9"/>
+      <text x="345" y="31" class="mtxt">REACT</text><circle cx="418" cy="27" r="2.5" fill="#8b5cf6"/>
+      <text x="441" y="31" class="mtxt">NEXT.JS</text><circle cx="526" cy="27" r="2.5" fill="#06b6d4"/>
+      <text x="549" y="31" class="mtxt">RAG</text><circle cx="603" cy="27" r="2.5" fill="#e879f9"/>
+      <text x="626" y="31" class="mtxt">N8N</text><circle cx="680" cy="27" r="2.5" fill="#8b5cf6"/>
+      <text x="703" y="31" class="mtxt">LLM AGENTS</text><circle cx="822" cy="27" r="2.5" fill="#06b6d4"/>
+      <text x="845" y="31" class="mtxt">INSIGHTFACE</text><circle cx="965" cy="27" r="2.5" fill="#e879f9"/>
+      <text x="988" y="31" class="mtxt">FAISS</text><circle cx="1058" cy="27" r="2.5" fill="#8b5cf6"/>
+      <text x="1081" y="31" class="mtxt">MONGODB</text><circle cx="1178" cy="27" r="2.5" fill="#06b6d4"/>
+      <text x="1201" y="31" class="mtxt">POSTGRESQL</text><circle cx="1317" cy="27" r="2.5" fill="#e879f9"/>
+      <text x="1340" y="31" class="mtxt">REDIS</text><circle cx="1410" cy="27" r="2.5" fill="#8b5cf6"/>
+      <text x="1433" y="31" class="mtxt">CELERY</text><circle cx="1517" cy="27" r="2.5" fill="#06b6d4"/>
+      <text x="1540" y="31" class="mtxt">DOCKER</text><circle cx="1626" cy="27" r="2.5" fill="#e879f9"/>
+      <text x="1649" y="31" class="mtxt">AWS</text><circle cx="1708" cy="27" r="2.5" fill="#8b5cf6"/>
+    </g>
+  </defs>
+
+  <style>
+    .mtxt {
+      font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 2.2px;
+      fill: #94a3b8;
+    }
+    @keyframes scrollLeft {
+      from { transform: translateX(0); }
+      to { transform: translateX(-1760px); }
+    }
+    .track {
+      animation: scrollLeft 28s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .track { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#marqueeClip)">
+    <rect x="2" y="2" width="896" height="50" rx="14" fill="#090e18"/>
+    <g class="track">
+      <use href="#marqueeSequence" x="0"/>
+      <use href="#marqueeSequence" x="1760"/>
+    </g>
+    <rect x="2" y="2" width="84" height="50" fill="url(#fadeLeft)"/>
+    <rect x="814" y="2" width="84" height="50" fill="url(#fadeRight)"/>
+  </g>
+  <rect x="2" y="2" width="896" height="50" rx="14" fill="none" stroke="url(#stripBorder)" stroke-width="1.2"/>
+</svg>
