@@ -47,7 +47,7 @@
   <text x="38" y="74" class="mono" font-size="12" font-weight="700" fill="#22d3ee">$ profile --status</text>
 
   <g class="mono" font-size="11.5">
-    <text x="38" y="98" class="r1"><tspan fill="#a78bfa">role     :</tspan> <tspan fill="#e2e8f0">AI Engineer @ Codesstellar</tspan></text>
+    <text x="38" y="98" class="r1"><tspan fill="#a78bfa">role     :</tspan> <tspan fill="#e2e8f0">AI Engineer @ Nexora India</tspan></text>
     <text x="38" y="120" class="r2"><tspan fill="#a78bfa">focus    :</tspan> <tspan fill="#e2e8f0">n8n · RAG · LLM Workflows · APIs</tspan></text>
     <text x="38" y="142" class="r3"><tspan fill="#a78bfa">backend  :</tspan> <tspan fill="#e2e8f0">Django REST · FastAPI · WebSockets</tspan></text>
     <text x="38" y="164" class="r4"><tspan fill="#a78bfa">infra    :</tspan> <tspan fill="#e2e8f0">Docker · Redis · Celery · AWS</tspan></text>

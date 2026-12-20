@@ -45,6 +45,7 @@
 
 | Role | Organization | Timeline | Focus & Impact |
 | :--- | :--- | :--- | :--- |
+| **AI Engineer** | **Nexora India** | `Present` · *Production* | Architecting and shipping full-stack AI products, agentic CRMs (including [RNR Infra Destot CRM](https://crm.rnrinfra.in/)), high-traffic platforms ([NEWS24x7 India](https://news24x7india.com/)), and automated workflows. |
 | **AI Engineer** | **Codesstellar Private Limited** | `May 2026 — Aug 2026` · *Remote* | Built **n8n AI automation workflows** integrating webhooks, APIs, LLMs, RAG components, databases, and backend services; built scraper normalization pipelines and validation/routing flows. |
 | **AI Intern** | **Eoxs** | `Apr 2026 — May 2026` · *Remote* | Built AI-driven workflow automation using **n8n**, API integrations, triggers, conditional routing, and custom JavaScript to reduce repeated manual operations. |
 | **Software Engineer Intern** | **Teknobit** | `Nov 2024 — May 2025` · *Gwalior, MP* | Built a **Django face-recognition backend** powered by **InsightFace** embeddings and **FAISS** similarity search with REST APIs for upload, processing, and identity matching. |
@@ -57,13 +58,27 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Deveshshrivas/Mail-devesh"><b>📬 Destot Mail</b></a><br/>
+      <b>🤖 Destot Agentic CRM (RNR Infra)</b> · <a href="https://crm.rnrinfra.in/">Live ↗</a><br/>
+      <sub><i>Agentic Real Estate CRM · Purchased by rnrinfra.in</i></sub><br/><br/>
+      Production agentic CRM deployed live for RNR Infra, automating lead qualification, property discovery workflows, WhatsApp pipelines, site-visit scheduling, and team routing.<br/><br/>
+      <code>AI Agents</code> · <code>Agentic CRM</code> · <code>TypeScript</code> · <code>WhatsApp</code> · <code>Webhooks</code> · <code>Production</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>📰 NEWS24x7 India</b> · <a href="https://news24x7india.com/">Live ↗</a> · <a href="https://github.com/Deveshshrivas/news24x7-india-structured-fullstack">GitHub ↗</a><br/>
+      <sub><i>Full-Stack Hindi News &amp; Media Platform · Production</i></sub><br/><br/>
+      Production newsroom platform with automatic Hindi/English/Hinglish SEO slugs, multi-role RBAC editorial dashboard, JWT auth, and dual MySQL/MongoDB backend support.<br/><br/>
+      <code>Next.js</code> · <code>TypeScript</code> · <code>Express</code> · <code>Drizzle ORM</code> · <code>MySQL</code> · <code>MongoDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Deveshshrivas/Mail-devesh"><b>📬 Destot Mail</b></a> · <a href="https://github.com/Deveshshrivas/Mail-devesh">GitHub ↗</a><br/>
       <sub><i>Business Email &amp; Developer API Platform · Infrastructure</i></sub><br/><br/>
       Multi-tenant email infrastructure featuring domain verification, scoped API keys, inbound/outbound processing, OTP, transactional and campaign workflows.<br/><br/>
       <code>Django REST</code> · <code>React/Vite</code> · <code>MongoDB</code> · <code>Celery</code> · <code>Redis</code> · <code>SMTP</code> · <code>Docker</code> · <code>Nginx</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Deveshshrivas/Salon-chatbot"><b>🤖 Neko Salon AI Bot</b></a><br/>
+      <a href="https://github.com/Deveshshrivas/Salon-chatbot"><b>💬 Neko Salon AI Bot</b></a> · <a href="https://github.com/Deveshshrivas/Salon-chatbot">GitHub ↗</a><br/>
       <sub><i>AI Automation &amp; RAG Assistant · AI Automation</i></sub><br/><br/>
       End-to-end conversational assistant built on n8n workflows, webhooks, APIs, RAG retrieval, LLM orchestration, validation, retries, and fallback handling.<br/><br/>
       <code>n8n</code> · <code>RAG</code> · <code>LLMs</code> · <code>Webhooks</code> · <code>APIs</code> · <code>JavaScript</code>
@@ -71,30 +86,16 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Deveshshrivas/facerecognition"><b>👁️ Face Recognition Backend</b></a><br/>
+      <a href="https://github.com/Deveshshrivas/facerecognition"><b>👁️ Face Recognition Backend</b></a> · <a href="https://github.com/Deveshshrivas/facerecognition">GitHub ↗</a><br/>
       <sub><i>Embedding Search &amp; Matching API · ML / CV</i></sub><br/><br/>
       Django REST pipeline for image processing, InsightFace embedding extraction, FAISS vector similarity search, and high-speed face matching endpoints.<br/><br/>
       <code>Python</code> · <code>Django</code> · <code>DRF</code> · <code>InsightFace</code> · <code>FAISS</code> · <code>Computer Vision</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Deveshshrivas/chat"><b>🎥 Video Conference</b></a><br/>
+      <a href="https://github.com/Deveshshrivas/chat"><b>🎥 Video Conference</b></a> · <a href="https://github.com/Deveshshrivas/chat">GitHub ↗</a><br/>
       <sub><i>Realtime Group Collaboration · Realtime</i></sub><br/><br/>
       Group video conferencing platform with dynamic rooms, persistent chat, and low-latency synchronized updates supporting 10–15 concurrent users per room.<br/><br/>
       <code>Agora Web SDK</code> · <code>Django</code> · <code>WebSockets</code> · <code>JavaScript</code> · <code>Realtime</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Deveshshrivas/ai-attendance-system"><b>🧠 AI Attendance System</b></a><br/>
-      <sub><i>Automated Vision Attendance · Computer Vision</i></sub><br/><br/>
-      Automated attendance capture and identity verification pipeline powered by face recognition models and structured backend APIs.<br/><br/>
-      <code>Python</code> · <code>Computer Vision</code> · <code>Face Recognition</code> · <code>REST APIs</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://deveshshrivas.github.io/#projects"><b>🏡 Real Estate CRM</b></a><br/>
-      <sub><i>WhatsApp Automation Workflow · Private Production</i></sub><br/><br/>
-      Automated WhatsApp workflows for property discovery, site-visit booking/cancellation, lead classification, salesperson routing, and OpenStreetMap location lookup.<br/><br/>
-      <code>AI Workflows</code> · <code>WhatsApp</code> · <code>Webhooks</code> · <code>APIs</code> · <code>OpenStreetMap</code>
     </td>
   </tr>
 </table>
