@@ -28,15 +28,15 @@
   <!-- Left Card: GitHub Telemetry -->
   <rect x="22" y="18" width="430" height="189" rx="16" fill="#0b111d" stroke="#1e293b" stroke-width="1.2"/>
   <text x="40" y="42" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#a78bfa">GITHUB TELEMETRY</text>
-  <text x="434" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">SYNCED 2026-12-30</text>
+  <text x="434" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">SYNCED 2026-12-31</text>
 
   <!-- Animated Contribution Ring -->
   <g transform="translate(102, 124)">
     <circle cx="0" cy="0" r="50" fill="none" stroke="#1e293b" stroke-width="9"/>
-    <circle cx="0" cy="0" r="50" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="54.13" transform="rotate(-90)">
-      <animate attributeName="stroke-dashoffset" from="314.16" to="54.13" dur="1.2s" fill="freeze"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="52.68" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="314.16" to="52.68" dur="1.2s" fill="freeze"/>
     </circle>
-    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#f8fafc">538</text>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#f8fafc">541</text>
     <text x="0" y="15" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" letter-spacing="0.8" fill="#94a3b8">1Y CONTRIBS</text>
   </g>
 
@@ -44,7 +44,7 @@
   <g>
     <rect x="176" y="64" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
     <text x="190" y="84" class="mono" font-size="9.5" fill="#64748b">COMMITS (1Y)</text>
-    <text x="190" y="109" class="sans" font-size="20" font-weight="700" fill="#22d3ee">505</text>
+    <text x="190" y="109" class="sans" font-size="20" font-weight="700" fill="#22d3ee">508</text>
 
     <rect x="310" y="64" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
     <text x="324" y="84" class="mono" font-size="9.5" fill="#64748b">OWNED REPOS</text>
@@ -56,7 +56,7 @@
 
     <rect x="310" y="132" width="122" height="58" rx="11" fill="#070b14" stroke="#1e293b"/>
     <text x="324" y="152" class="mono" font-size="9.5" fill="#64748b">ACTIVE / STREAK</text>
-    <text x="324" y="177" class="sans" font-size="18" font-weight="700" fill="#34d399">75d · 8d</text>
+    <text x="324" y="177" class="sans" font-size="18" font-weight="700" fill="#34d399">76d · 8d</text>
   </g>
 
   <!-- Right Card: Primary Stack Distribution -->
